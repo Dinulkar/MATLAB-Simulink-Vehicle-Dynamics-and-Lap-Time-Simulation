@@ -1,6 +1,6 @@
 # Physics-Based Vehicle Dynamics Modelling and Lap-Time Simulation Framework
 
-**An ongoing engineering project focused on developing a physics-based vehicle dynamics and lap-time simulation framework using MATLAB and Simulink.**
+**An engineering project focused on developing a physics-based vehicle dynamics simulation and PID-based track-following framework using MATLAB and Simulink, implemented with real Silverstone Formula 1 Grand Prix circuit geometry.**
 
 ![Project Status](https://img.shields.io/badge/Status-Completed-Green)
 ![Language](https://img.shields.io/badge/Language-MATLAB%20%7C%20Simulink-blue)
@@ -8,31 +8,28 @@
 
 ## Overview
 
-This project aims to develop a modular vehicle dynamics simulation framework based on fundamental engineering principles and mathematical modelling.
+This project implements a vehicle dynamics simulation framework capable of following a real racing circuit using MATLAB and Simulink.
 
-MATLAB is used for vehicle parameterisation, simulation configuration, input preparation and results analysis, while Simulink serves as the primary environment for implementing and executing vehicle dynamics models.
+Simulink serves as the primary environment for vehicle dynamics modelling, state integration, tyre-force calculations and steering control. MATLAB is used for vehicle parameterisation, Silverstone track-data processing, simulation configuration and results analysis.
 
 ## Project Objectives
 
-- Develop mathematical models of vehicle motion.
-- Implement longitudinal, lateral and yaw dynamics.
-- Investigate linear and nonlinear tyre models.
-- Incorporate aerodynamic drag and downforce.
-- Implement friction-circle and friction-ellipse constraints.
-- Develop dynamic bicycle models.
-- Investigate numerical integration techniques.
-- Implement track geometry and lap-time calculations.
-- Perform vehicle parameter sensitivity analysis and optimisation.
-- Establish model verification and validation procedures.
+- Implement longitudinal, lateral and yaw vehicle dynamics.
+- Develop front and rear tyre slip-angle calculations.
+- Model lateral tyre forces and vehicle response.
+- Implement PID-based steering control.
+- Incorporate curvature feedforward and preview-based steering.
+- Import and process real Silverstone GP circuit geometry.
+- Calculate track-relative position and tracking errors.
+- Analyse vehicle trajectory and steering performance.
+- Establish a foundation for lap-time simulation and vehicle performance evaluation.
 
 ## Technical Scope
 
 - **Vehicle Dynamics:** Longitudinal, lateral and yaw modelling.
-- **Tyre Modelling:** Slip angles, tyre forces and Magic Formula foundations.
-- **Aerodynamics:** Drag, downforce and normal load distribution.
-- **Lap-Time Simulation:** Track curvature, cornering limits, acceleration and braking constraints.
-- **Numerical Methods:** Euler, Runge-Kutta and numerical convergence.
-- **Optimisation:** Parameter sensitivity and lap-time improvement.
+- **Tyre Modelling:** Front and rear slip angles and lateral tyre forces.
+- **Steering Control:** PID control, curvature feedforward, preview distance, steering saturation and rate limiting.
+- **Track Geometry:** Centreline coordinates, track boundaries, heading and curvature.
 
 ## Technology Stack
 
@@ -42,29 +39,12 @@ MATLAB is used for vehicle parameterisation, simulation configuration, input pre
 | Simulink | Primary dynamic simulation |
 | Git/GitHub | Version control |
 
-## Development Status
-
-**Project Status: Work in Progress**
-
-Development progresses from mathematical foundations and initial bicycle modelling towards nonlinear vehicle dynamics, advanced tyre modelling, lap-time simulation and optimisation.
-
-The models are preliminary engineering implementations and are not yet experimentally validated.
-
-## Future Development
-
-- Advanced tyre and aerodynamic modelling.
-- Load transfer and combined-slip dynamics.
-- Extended full-vehicle modelling.
-- Dynamic trajectory simulation.
-- Lap-time optimisation.
-- Model verification and experimental validation.
-
 ## Disclaimer
 
-Independent engineering and research project developed for educational and technical exploration of vehicle dynamics and numerical simulation.
+Independent engineering project developed for educational and research purposes. Simulation results are preliminary and require further verification and validation before being considered representative of real vehicle performance.
 
 ---
 
 **Author:** Dinesh Kumar Rajakumaran
 
-**Areas of Interest:** Vehicle Dynamics | MATLAB | Simulink | Mathematical Modelling | Numerical Simulation | Automotive Engineering
+**Areas of Interest:** Vehicle Dynamics | MATLAB | Simulink | PID Control | Track Simulation | Motorsport Engineering | Automotive Engineering
